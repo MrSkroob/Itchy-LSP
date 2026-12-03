@@ -14,6 +14,9 @@ Currently supports:
 
 ..that's it!
 
+# Trying it out
+https://soft-marigold-2fa41b.netlify.app
+
 # Getting started
 Assuming you have VSCode and Python 3.10+ installed:
 
